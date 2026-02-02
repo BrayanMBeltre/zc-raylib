@@ -1,0 +1,21 @@
+//> link: -lraylib
+//> link: -framework CoreVideo -framework IOKit -framework Cocoa -framework OpenGL
+// If you installed raylib via Homebrew, you may also need these search paths:
+//> lib: /opt/homebrew/lib
+//> include: /opt/homebrew/include
+
+import "raylib.h"
+
+fn main() -> int {
+    InitWindow(800, 450, "Hello Zen-C + Raylib")
+    
+    while !WindowShouldClose() {
+        BeginDrawing()
+        ClearBackground(RAYWHITE)
+        DrawText("Congrats! Raylib is working!", 190, 200, 20, LIGHTGRAY)
+        EndDrawing()
+    }
+    
+    CloseWindow()
+    return 0
+}
